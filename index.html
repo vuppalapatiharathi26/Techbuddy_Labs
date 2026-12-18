@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name = "description" content = "TechBuddy Labs builds modern digital solutions through technology, creativity and innovation.">
+        <meta name = "theme-color" content = "#0b1020">
+        <title>
+        TechBuddy Labs | Building Digital Experiences
+        </title>
+        <link rel = "preconnect" href = "https://fonts.googleapis.com">
+        <link rel = "preconnect" href = "https://fonts.gstatic.com" crossorigin>
+        <link href = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel = "stylesheet">
+        <link rel = "stylesheet" href = "./css/style.css">
+        <script>
+            const savedTheme = localStorage.getItem('theme');
+            const preferedTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.dataset.theme = savedTheme || preferedTheme;
+
+        </script>
+    </head>
+    <body>
+        <header class = "header" id = "header">
+            <div class = "container navbar">
+                <a href = "/" class = "logo">
+                    TechBuddy<span>Labs</span>
+                </a>
+                <nav class = "nav" id = "nav">
+                    <a href = "#home" class = "nav-link">Home</a>
+                    <a href = "#services" class = "nav-link">Services</a>
+                    <a href = "#process" class = "nav-link">Process</a>
+                    <a href = "#contact" class = "nav-link">Contact</a>
+                </nav>
+                <div class = "nav-actions">
+                    <button class = "theme-toggle" id = "theme-toggle" aria-label = "Switch theme">
+                        <span id = "theme-icon">☀</span>
+                    </button>
+                    <button class = "menu-toggle" id = "menu-toggle" aria-label = "Open navigation menu" aria-expanded = "false">
+                        ☰
+                    </button>
+                </div>
+            </div>
+
+        </header>
+        <main>
+            <section class = "hero section" id = "home">
+                <div class = "container hero-grid">
+                    <div class = "hero-content">
+                        <span class = "eyebrow">
+                            <span class = "status-dot"></span>
+                            INNOVATION STARTS HERE 
+                        </span>
+                        <h1>
+                            Building Digital <spans>Experiences</spans>
+                            That matters
+                        </h1>
+                        <p class = "hero-description">
+                            We transform ideas into powerful digital
+                        solutions through technology, creativity
+                        and innovation.
+                        </p>
+                        <div class = "hero-buttons">
+                            <a href = "#contact" class = "btn btn-primary">
+                                Let's Talk <span>-></span>
+                            </a>
+                            <a href = "#services" class = "btn btn-secondary">
+                                Explore Services
+                            </a>
+
+                        </div>
+                        <div class = "hero-note">
+                            <span class = "status-dot"></span>
+                            Turing ideas into reality.
+                        </div>
+                    </div>
+                    <div class = "hero-visual">
+                        <div class = "code-card">
+                            <div class = "code-header">
+                                <div class = "window-controls">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <p>innovation.js</p>
+
+                            </div>
+                            <div class = "code-content">
+                                <p><span class = "code-purple">const</span> project = {</p>
+                                    <p class = "intent"> name: <span class = "code-green">"TechBuddy Labs"</span>, </p>
+                                    <p class = "intent"> vision : <span class = "code-green">"Think.Build.Innovate"</span>, </p>
+                                    <p class = "intent"> mission : <span class = "code-orange">true</span>, </p>
+                                    <p class = "intent"> future : <span class = "code-green"> "Unlimited"</span></p>
+                                <p>};</p>
+                                <br>
+                                <p><span class = "code-purple">function</span> 
+                                    <span class = "code-blue">buildFuture</span> () {
+                                </p>
+                                    <p class = "intent"><span class = "code-purple"> return </span>
+                                    <span class = "code-green"> "Something Amazing"</span>;
+                                </p>
+                                </p>} </p>
+                            </div>
+                            <div class = "code-footer">
+                                <span class = "status-dot"></span>
+                                All systems operational
+                            </div>
+                            <div class = "floating-card">
+                                <span>✦</span>
+                                <div>
+                                    <strong>Creative Thinking</strong>
+                                    <small> Beyond ordinary boundaries</small>
+                                </div>
+                            </div>
+                        </div>
+                        </section>
+                        <section class = "services section" id = "services">
+                            <div class = "container">
+                                <div class = "section-heading">
+                                    <span class = "eyebrow">What We Do</span>
+                                    <h2> Our <span> Services</span>
+                                    </h2>
+                                    <p>
+                                        Exploring technology and building solutions
+                        that make a difference.
+                                    </p>
+                                </div>
+                                <div class = "services-grid">
+                                    <div class = "service-icon">⌘</div>
+                                    <h3>Web Development</h3>
+                                    <p>Building responsive and modern websites
+                            with clean, maintainable code.</p>
+                                    <a href = "#contact" class = "btn btn-secondary">
+                                        Explore Services
+                                    </a>
+                                    </article>
+                                    <article class = "service-card">
+                                        <div class = "service-icon">◈</div>
+                                        <h3>UI/UX Design</h3>
+                                        <p>Creating intuitive interfaces and
+                            meaningful digital experiences.</p>
+                            <a href = "#contact" class = "btn btn-secondary">
+                                Explore More
+                            </a>
+                            </article>
+                            <article class = "service-card">
+                                <div class = "service-icon">⌘</div>
+                                <h3>Digital Solutions</h3>
+                                <p>Turning complex requirements into
+                            practical technology solutions.</p>
+                                <a href = "#contact" class = "btn btn-secondary">
+                                    Explore More
+                                </a>
+                                </article>
+                                <article class = "service-card">
+                                    <div class = "service-icon">◈</div>
+                                    <h3>Cyber Security</h3>
+                                    <p>Understanding digital threats and
+                            building security-focused solutions.</p>
+                                    <a href = "#contact" class = "btn btn-secondary">
+                                        Explore More
+                                    </a>
+                                    </article>
+                                </div>
+                        </div>
+                        </section>
+                         <section class="process section" id="process">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">HOW WE WORK</span>
+
+                    <h2>
+                        From Ideas to <span>Reality</span>
+                    </h2>
+
+                    <p>
+                        A simple and structured approach to
+                        creating meaningful digital experiences.
+                    </p>
+
+                </div>
+
+                <div class="process-grid">
+
+                    <article class="process-card">
+                        <span class="step-number">01</span>
+                        <h3>Discover</h3>
+                        <p>
+                            We understand the idea, requirements
+                            and goals of every project.
+                        </p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="step-number">02</span>
+                        <h3>Plan</h3>
+                        <p>
+                            We create a clear strategy and
+                            define the project direction.
+                        </p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="step-number">03</span>
+                        <h3>Develop</h3>
+                        <p>
+                            We turn the planned ideas into
+                            functional digital solutions.
+                        </p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="step-number">04</span>
+                        <h3>Deliver</h3>
+                        <p>
+                            We test, refine and deliver
+                            the completed experience.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+
+            <div class="container contact-grid">
+
+                <div class="contact-content">
+
+                    <span class="eyebrow">GET IN TOUCH</span>
+
+                    <h2>
+                        Have an idea?
+                        <span>Let's build it.</span>
+                    </h2>
+
+                    <p>
+                        Have a project in mind or want to
+                        discuss an opportunity? Send us a
+                        message. We'd love to hear from you.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>✉</span>
+                        <div>
+                            <strong>Let's connect</strong>
+                            <p>Tell us what you're thinking.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="contact-form-wrapper">
+
+                    <form id="contact-form" novalidate>
+
+                        <input
+                            type="hidden"
+                            name="access_key"
+                            value="YOUR_ACCESS_KEY_HERE"
+                        >
+
+                        <input
+                            type="checkbox"
+                            name="botcheck"
+                            class="hidden"
+                            style="display: none;"
+                            tabindex="-1"
+                            autocomplete="off"
+                        >
+
+                        <div class="form-group">
+
+                            <label for="name">Your Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">Your Message</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Tell us about your idea..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary submit-btn"
+                        >
+                            Send Message <span>→</span>
+                        </button>
+
+                        <p
+                            id="form-status"
+                            class="form-status"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                TechBuddy<span>Labs.</span>
+            </a>
+
+            <p>
+                © <span id="current-year"></span>
+                TechBuddy Labs. All rights reserved.
+            </p>
+
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+
+</body>
+</html>
