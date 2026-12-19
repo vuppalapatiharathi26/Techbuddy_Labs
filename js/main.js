@@ -13,7 +13,14 @@ const navigationLinks = document.querySelectorAll(".nav-link");
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 
+const contactDialog =
+    document.getElementById("contact-dialog");
 
+const openContactFormButton =
+    document.getElementById("open-contact-form");
+
+const closeContactFormButton =
+    document.getElementById("close-contact-form");
 /* =====================================
    2. THEME MANAGEMENT
 ===================================== */
@@ -115,6 +122,77 @@ document.addEventListener("keydown", (event) => {
 
 });
 
+/* =====================================
+   CONTACT FORM MODAL
+===================================== */
+
+
+/* =====================================
+   CONTACT FORM MODAL
+===================================== */
+
+// Check whether all required elements exist
+
+console.log("Contact modal elements:", {
+    dialog: contactDialog,
+    openButton: openContactFormButton,
+    closeButton: closeContactFormButton
+});
+
+
+if (
+    contactDialog &&
+    openContactFormButton &&
+    closeContactFormButton
+) {
+
+    // OPEN MODAL
+
+    openContactFormButton.addEventListener("click", () => {
+
+        console.log("Opening contact form...");
+
+        if (!contactDialog.open) {
+            contactDialog.showModal();
+        }
+
+        const nameInput = document.getElementById("name");
+
+        nameInput?.focus();
+
+    });
+
+
+    // CLOSE MODAL
+
+    closeContactFormButton.addEventListener("click", () => {
+
+        contactDialog.close();
+
+    });
+
+
+    // CLOSE WHEN CLICKING OUTSIDE THE FORM
+
+    contactDialog.addEventListener("click", (event) => {
+
+        if (event.target === contactDialog) {
+
+            contactDialog.close();
+
+        }
+
+    });
+
+} else {
+
+    console.error(
+        "Contact modal elements are missing. Check your HTML IDs."
+    );
+
+}
+
+
 
 
 
@@ -125,7 +203,7 @@ document.addEventListener("keydown", (event) => {
 // Select elements that should animate
 
 const revealElements = document.querySelectorAll(
-    ".section-heading, .service-card, .process-card, .contact-content, .contact-form-wrapper"
+    ".section-heading, .service-card, .process-card, .contact-content, .contact-invite-card"
 );
 
 
@@ -338,6 +416,10 @@ if (contactForm && formStatus) {
 /* =====================================
    6. DYNAMIC COPYRIGHT YEAR
 ===================================== */
+const currentYearElement =
+    document.getElementById("current-year");
 
-document.getElementById("current-year").textContent =
-    new Date().getFullYear();
+if (currentYearElement) {
+    currentYearElement.textContent =
+        new Date().getFullYear();
+}
